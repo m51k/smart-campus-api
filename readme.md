@@ -32,16 +32,9 @@ git clone https://github.com/m51k/smart-campus-api.git
 mvn clean package
 ```
 
-**3. Deploy to Tomcat:**
-
-Copy the generated WAR file to your Tomcat webapps folder:
-```bash
-cp target/smartcampus.war /path/to/tomcat/webapps/
-```
-
 Or in NetBeans: Right-click project and click **Run**
 
-**4. Access the API:**
+**3. Access the API:**
 ```
 http://localhost:8080/smartcampus/api/v1/
 ```
