@@ -1,0 +1,15 @@
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/models/ErrorMessage.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/resources/DiscoveryResource.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/resources/JakartaEE8Resource.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/SmartCampusApp.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/models/Sensor.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/exceptions/Exceptions.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/resources/SensorReadingResource.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/JakartaRestConfiguration.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/exceptions/Mappers.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/store/DataStore.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/resources/SensorRoom.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/models/SensorReading.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/exceptions/LoggingFilter.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/models/Room.java
+/home/nep/NetBeansProjects/smartcampus/src/main/java/com/westminster/smartcampus/resources/SensorResource.java
